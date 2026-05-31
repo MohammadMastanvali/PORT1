@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MD MASTANVALI – Full Stack Developer, Web Developer & Problem Solver. Explore my portfolio, projects, skills, and contact information." />
+  <meta name="keywords" content="MD MASTANVALI, Full Stack Developer, Web Developer, React, Node.js, Portfolio" />
+  <meta name="author" content="MD MASTANVALI" />
+  <meta property="og:title" content="MD MASTANVALI | Full Stack Developer" />
+  <meta property="og:description" content="Professional portfolio of MD MASTANVALI – Full Stack Developer & Tech Enthusiast." />
+  <meta property="og:type" content="website" />
+  <title>MD MASTANVALI | Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">MM</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="MD MASTANVALI home">
+        <span class="logo-bracket">&lt;</span>MD MASTANVALI<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="hero-greeting reveal">Hello, I'm</p>
+        <h1 class="hero-name reveal">MD MASTANVALI</h1>
+        <div class="hero-typing-wrap reveal">
+          <span class="hero-typing-prefix">I'm a </span>
+          <span class="hero-typing" id="typingText" aria-live="polite"></span>
+          <span class="hero-cursor" aria-hidden="true">|</span>
+        </div>
+        <p class="hero-summary reveal">
+          A passionate Full Stack Developer dedicated to crafting elegant, performant web experiences. I turn complex problems into clean, maintainable code — and I never stop learning.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-code"></i> View Projects
+          </a>
+          <a href="#" class="btn btn-outline" download>
+            <i class="fas fa-download"></i> Resume
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fas fa-envelope"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-socials reveal">
+          <a href="https://github.com/MohammadMastanvali" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/md-mastanvali-539756296/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:mastanvalimd54@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-avatar reveal">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <span class="avatar-initials">MM</span>
+          </div>
+        </div>
+        <div class="avatar-badge">
+          <i class="fas fa-circle"></i> Available for Work
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <i class="fas fa-arrow-down"></i>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01. About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm <strong>MD MASTANVALI</strong>, a Full Stack Developer with a deep passion for building web applications that are fast, accessible, and user-centric. I thrive at the intersection of design and engineering.</p>
+          <p>My journey began with curiosity — why does a webpage load faster here? How does this API work? That curiosity became a career. Today I work across the full stack: React on the front, Node.js and Express on the back, MongoDB and SQL underneath.</p>
+          <p>I'm a firm believer in continuous learning. Technologies evolve fast, and I keep pace through personal projects, open-source contributions, and staying plugged into the developer community.</p>
+          <p>My goal: join a team where good engineering is taken seriously, ship meaningful products, and grow every single day.</p>
+          <div class="about-tags">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Clean Code Advocate</span>
+            <span class="tag">Continuous Learner</span>
+            <span class="tag">Team Player</span>
+          </div>
+        </div>
+        <div class="about-info reveal">
+          <div class="info-card">
+            <div class="info-row"><span class="info-label"><i class="fas fa-user"></i> Name</span><span>MD MASTANVALI</span></div>
+            <div class="info-row"><span class="info-label"><i class="fas fa-envelope"></i> Email</span><a href="mailto:mastanvalimd54@gmail.com">mastanvalimd54@gmail.com</a></div>
+            <div class="info-row"><span class="info-label"><i class="fab fa-github"></i> GitHub</span><a href="https://github.com/MohammadMastanvali" target="_blank" rel="noopener">MohammadMastanvali</a></div>
+            <div class="info-row"><span class="info-label"><i class="fab fa-linkedin"></i> LinkedIn</span><a href="https://www.linkedin.com/in/md-mastanvali-539756296/" target="_blank" rel="noopener">md-mastanvali</a></div>
+            <div class="info-row"><span class="info-label"><i class="fas fa-map-marker-alt"></i> Location</span><span>India</span></div>
+            <div class="info-row"><span class="info-label"><i class="fas fa-briefcase"></i> Status</span><span class="status-open">Open to Opportunities</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section" id="stats" aria-label="Statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <div class="stat-num" data-target="15">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num" data-target="10">0</div>
+          <div class="stat-label">Certifications Earned</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num" data-target="12">0</div>
+          <div class="stat-label">Technologies Learned</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num" data-target="200">0</div>
+          <div class="stat-label">GitHub Contributions</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02. Skills</span>
+        <h2 class="section-title">Tech Stack</h2>
+      </div>
+      <div class="skills-categories">
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><i class="fas fa-palette"></i> Frontend</h3>
+          <div class="skill-cards">
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-html5"></i></div><span>HTML5</span><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-css3-alt"></i></div><span>CSS3</span><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-js-square"></i></div><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-react"></i></div><span>React</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-cards">
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-node-js"></i></div><span>Node.js</span><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-bolt"></i></div><span>Express.js</span><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><i class="fas fa-database"></i> Database</h3>
+          <div class="skill-cards">
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-leaf"></i></div><span>MongoDB</span><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-table"></i></div><span>SQL</span><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><i class="fas fa-tools"></i> Tools</h3>
+          <div class="skill-cards">
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-git-alt"></i></div><span>Git</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-github"></i></div><span>GitHub</span><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-code"></i></div><span>VS Code</span><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03. Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+        <p class="section-sub">Live-fetched from my GitHub profile</p>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <div class="projects-loading" id="projectsLoading">
+          <i class="fas fa-circle-notch fa-spin"></i> Loading projects from GitHub…
+        </div>
+      </div>
+      <div class="projects-cta reveal">
+        <a href="https://github.com/MohammadMastanvali" target="_blank" rel="noopener" class="btn btn-outline">
+          <i class="fab fa-github"></i> See All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04. Experience</span>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2024</span>
+            <h3>Full Stack Web Development Training</h3>
+            <p class="timeline-org">Self-Directed Learning & Online Platforms</p>
+            <p>Completed comprehensive training in MERN stack — MongoDB, Express.js, React, and Node.js — building end-to-end applications from scratch and deploying them to production environments.</p>
+            <div class="timeline-tags"><span>MERN Stack</span><span>REST APIs</span><span>Deployment</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2024</span>
+            <h3>Web Development Workshop</h3>
+            <p class="timeline-org">Technical Community Program</p>
+            <p>Participated in intensive hands-on workshops covering modern frontend development practices, responsive design, and JavaScript frameworks. Collaborated with peers on real-world mini projects.</p>
+            <div class="timeline-tags"><span>React</span><span>Responsive Design</span><span>Team Collaboration</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2023</span>
+            <h3>Open Source Contributor</h3>
+            <p class="timeline-org">GitHub Community</p>
+            <p>Started contributing to open-source repositories, raising issues, submitting pull requests, and building personal projects that demonstrate core full-stack capabilities.</p>
+            <div class="timeline-tags"><span>Open Source</span><span>Git</span><span>GitHub</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2023</span>
+            <h3>Computer Science Studies</h3>
+            <p class="timeline-org">Degree Program</p>
+            <p>Pursuing formal education in Computer Science, gaining deep foundations in data structures, algorithms, database management, operating systems, and software engineering principles.</p>
+            <div class="timeline-tags"><span>DSA</span><span>DBMS</span><span>OS</span><span>Software Engineering</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05. Achievements</span>
+        <h2 class="section-title">Milestones</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal">
+          <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+          <h3>Full Stack Development</h3>
+          <p class="achievement-issuer">Certification Program</p>
+          <p>Earned certification in MERN Stack development covering React, Node.js, Express, and MongoDB with project-based assessment.</p>
+          <span class="achievement-badge">Certification</span>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+          <h3>Hackathon Participant</h3>
+          <p class="achievement-issuer">Tech Competition</p>
+          <p>Competed in a 24-hour hackathon, prototyping and presenting a working web application that addressed a real-world problem.</p>
+          <span class="achievement-badge">Hackathon</span>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon"><i class="fab fa-js-square"></i></div>
+          <h3>JavaScript Mastery</h3>
+          <p class="achievement-issuer">Online Learning Platform</p>
+          <p>Completed advanced JavaScript course covering ES6+, async/await, closures, prototypes, and modern design patterns.</p>
+          <span class="achievement-badge">Certification</span>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon"><i class="fab fa-react"></i></div>
+          <h3>React Developer Certification</h3>
+          <p class="achievement-issuer">Online Platform</p>
+          <p>Certified in building production React applications with hooks, context API, performance optimization, and testing.</p>
+          <span class="achievement-badge">Certification</span>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon"><i class="fas fa-users"></i></div>
+          <h3>Technical Workshop Completion</h3>
+          <p class="achievement-issuer">Developer Community</p>
+          <p>Completed a series of professional workshops covering DevOps fundamentals, CI/CD pipelines, and cloud deployment basics.</p>
+          <span class="achievement-badge">Workshop</span>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="achievement-icon"><i class="fas fa-star"></i></div>
+          <h3>100 GitHub Contributions</h3>
+          <p class="achievement-issuer">GitHub</p>
+          <p>Achieved 100+ contributions milestone on GitHub through consistent coding, project updates, and open-source engagement.</p>
+          <span class="achievement-badge">Milestone</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">06. Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-sub">Have a project in mind, or just want to say hi? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:mastanvalimd54@gmail.com">mastanvalimd54@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/MohammadMastanvali" target="_blank" rel="noopener">MohammadMastanvali</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/md-mastanvali-539756296/" target="_blank" rel="noopener">md-mastanvali</a>
+            </div>
+          </div>
+          <div class="contact-availability">
+            <i class="fas fa-circle pulse"></i>
+            Currently open to full-time roles and freelance projects.
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+            <span class="form-error" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity…" required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>MD MASTANVALI<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-tagline">Building the web, one commit at a time.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/MohammadMastanvali" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/md-mastanvali-539756296/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:mastanvalimd54@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> MD MASTANVALI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
